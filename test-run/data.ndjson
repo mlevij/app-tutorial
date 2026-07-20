@@ -1,0 +1,7 @@
+{"meta":{},"name":"env.mean_color.r","timestamp":"2026-07-20T16:27:25.324079324","value":103.3069708543706}
+{"meta":{},"name":"env.mean_color.g","timestamp":"2026-07-20T16:27:25.324079324","value":117.62121703062698}
+{"meta":{},"name":"env.mean_color.b","timestamp":"2026-07-20T16:27:25.324079324","value":120.57314232103398}
+{"meta":{},"name":"env.mean_color.r","timestamp":"2026-07-20T16:30:18.698113269","value":103.3069708543706}
+{"meta":{},"name":"env.mean_color.g","timestamp":"2026-07-20T16:30:18.698113269","value":117.62121703062698}
+{"meta":{},"name":"env.mean_color.b","timestamp":"2026-07-20T16:30:18.698113269","value":120.57314232103398}
+{"meta":{"filename":"snapshot.jpg"},"name":"upload","timestamp":"2026-07-20T16:30:18.698113269","value":"/home/mlevij/my-amazing-app-name/test-run/uploads/1784583018698113269-snapshot.jpg"}
