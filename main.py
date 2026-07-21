@@ -10,7 +10,7 @@ def compute_mean_color(image):
 
 def main():
     with Plugin() as plugin:
-        with Camera(device=Path("/mnt/c/Users/mlevij/Desktop/IMG_1172-01.jpeg")) as camera:
+        with Camera(device="rtsp://admin:Sysadmin25!!@10.107.0.233:10008/h264Preview_01_main") as camera:
             snapshot = camera.snapshot()
 
         mean_color = compute_mean_color(snapshot.data)
